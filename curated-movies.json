@@ -1,0 +1,82 @@
+{
+  "metas": [
+    {
+      "id": "tt4729430",
+      "type": "movie",
+      "name": "Klaus",
+      "releaseInfo": "2019"
+    },
+    {
+      "id": "tt14849194",
+      "type": "movie",
+      "name": "The Holdovers",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tt0388473",
+      "type": "movie",
+      "name": "Tokyo Godfathers",
+      "releaseInfo": "2003"
+    },
+    {
+      "id": "tt0038650",
+      "type": "movie",
+      "name": "It's a Wonderful Life",
+      "releaseInfo": "1946"
+    },
+    {
+      "id": "tt0096061",
+      "type": "movie",
+      "name": "Scrooged",
+      "releaseInfo": "1988"
+    },
+    {
+      "id": "tt0420223",
+      "type": "movie",
+      "name": "Stranger Than Fiction",
+      "releaseInfo": "2006"
+    },
+    {
+      "id": "tt0338013",
+      "type": "movie",
+      "name": "Eternal Sunshine of the Spotless Mind",
+      "releaseInfo": "2004"
+    },
+    {
+      "id": "tt2543164",
+      "type": "movie",
+      "name": "Arrival",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "tt0268126",
+      "type": "movie",
+      "name": "Adaptation.",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "tt15339456",
+      "type": "movie",
+      "name": "Marcel the Shell with Shoes On",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "tt0101698",
+      "type": "movie",
+      "name": "Defending Your Life",
+      "releaseInfo": "1991"
+    },
+    {
+      "id": "tt7979580",
+      "type": "movie",
+      "name": "The Mitchells vs. the Machines",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "tt2278388",
+      "type": "movie",
+      "name": "The Grand Budapest Hotel",
+      "releaseInfo": "2014"
+    }
+  ]
+}
