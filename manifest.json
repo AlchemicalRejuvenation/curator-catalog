@@ -1,8 +1,8 @@
 {
   "id": "org.alchemist.curator.catalog",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "name": "Curator Catalog",
-  "description": "Auto-synced movie & TV catalog (zero Trakt OAuth).",
+  "description": "Auto-synced movie & TV catalogs (zero Trakt OAuth).",
   "resources": [
     "catalog"
   ],
@@ -23,6 +23,16 @@
       "type": "series",
       "id": "curated-shows",
       "name": "Curated Shows"
+    },
+    {
+      "type": "movie",
+      "id": "mumsy-movies",
+      "name": "Curated Movies (Mumsy)"
+    },
+    {
+      "type": "series",
+      "id": "mumsy-shows",
+      "name": "Curated Shows (Mumsy)"
     }
   ]
 }
