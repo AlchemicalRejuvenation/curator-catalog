@@ -1,0 +1,52 @@
+{
+  "metas": [
+    {
+      "id": "tt5687612",
+      "type": "series",
+      "name": "Fleabag",
+      "releaseInfo": "2016"
+    },
+    {
+      "id": "tt3526078",
+      "type": "series",
+      "name": "Schitt's Creek",
+      "releaseInfo": "2015"
+    },
+    {
+      "id": "tt7520794",
+      "type": "series",
+      "name": "Russian Doll",
+      "releaseInfo": "2019"
+    },
+    {
+      "id": "tt5580146",
+      "type": "series",
+      "name": "Maniac",
+      "releaseInfo": "2018"
+    },
+    {
+      "id": "tt5753856",
+      "type": "series",
+      "name": "Dark",
+      "releaseInfo": "2017"
+    },
+    {
+      "id": "tt31315815",
+      "type": "series",
+      "name": "A Man on the Inside",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tt11680642",
+      "type": "series",
+      "name": "Pantheon",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "tt15332924",
+      "type": "series",
+      "name": "The Resort",
+      "releaseInfo": "2022"
+    }
+  ]
+}
