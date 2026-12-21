@@ -1,0 +1,88 @@
+{
+  "metas": [
+    {
+      "id": "tt0460627",
+      "type": "series",
+      "name": "Bones",
+      "releaseInfo": "2005"
+    },
+    {
+      "id": "tt1196946",
+      "type": "series",
+      "name": "The Mentalist",
+      "releaseInfo": "2008"
+    },
+    {
+      "id": "tt0491738",
+      "type": "series",
+      "name": "Psych",
+      "releaseInfo": "2006"
+    },
+    {
+      "id": "tt0312172",
+      "type": "series",
+      "name": "Monk",
+      "releaseInfo": "2002"
+    },
+    {
+      "id": "tt1358522",
+      "type": "series",
+      "name": "White Collar",
+      "releaseInfo": "2009"
+    },
+    {
+      "id": "tt1551632",
+      "type": "series",
+      "name": "Rizzoli & Isles",
+      "releaseInfo": "2010"
+    },
+    {
+      "id": "tt11691774",
+      "type": "series",
+      "name": "Only Murders in the Building",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "tt0106004",
+      "type": "series",
+      "name": "Frasier",
+      "releaseInfo": "1993"
+    },
+    {
+      "id": "tt3609352",
+      "type": "series",
+      "name": "Grace and Frankie",
+      "releaseInfo": "2015"
+    },
+    {
+      "id": "tt1583607",
+      "type": "series",
+      "name": "Hot in Cleveland",
+      "releaseInfo": "2010"
+    },
+    {
+      "id": "tt26670955",
+      "type": "series",
+      "name": "A Man on the Inside",
+      "releaseInfo": "2024"
+    },
+    {
+      "id": "tt10590066",
+      "type": "series",
+      "name": "All Creatures Great and Small",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tt1442462",
+      "type": "series",
+      "name": "The Good Wife",
+      "releaseInfo": "2009"
+    },
+    {
+      "id": "tt26591110",
+      "type": "series",
+      "name": "Elsbeth",
+      "releaseInfo": "2024"
+    }
+  ]
+}
