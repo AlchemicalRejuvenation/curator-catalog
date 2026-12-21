@@ -1,0 +1,28 @@
+{
+  "id": "org.alchemist.curator.catalog",
+  "version": "1.0.0",
+  "name": "Curator Catalog",
+  "description": "Auto-synced movie & TV catalog (zero Trakt OAuth).",
+  "resources": [
+    "catalog"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "idPrefixes": [
+    "tt"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "curated-movies",
+      "name": "Curated Movies"
+    },
+    {
+      "type": "series",
+      "id": "curated-shows",
+      "name": "Curated Shows"
+    }
+  ]
+}
