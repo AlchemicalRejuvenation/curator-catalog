@@ -1,12 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt4729430",
-      "type": "movie",
-      "name": "Klaus",
-      "releaseInfo": "2019"
-    },
-    {
       "id": "tt14849194",
       "type": "movie",
       "name": "The Holdovers",
@@ -25,22 +19,10 @@
       "releaseInfo": "1988"
     },
     {
-      "id": "tt0420223",
-      "type": "movie",
-      "name": "Stranger Than Fiction",
-      "releaseInfo": "2006"
-    },
-    {
       "id": "tt0338013",
       "type": "movie",
       "name": "Eternal Sunshine of the Spotless Mind",
       "releaseInfo": "2004"
-    },
-    {
-      "id": "tt2543164",
-      "type": "movie",
-      "name": "Arrival",
-      "releaseInfo": "2016"
     },
     {
       "id": "tt0268126",
