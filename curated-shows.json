@@ -1,16 +1,58 @@
 {
   "metas": [
     {
+      "id": "tt11280740",
+      "type": "series",
+      "name": "Severance",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "tt10986410",
+      "type": "series",
+      "name": "Ted Lasso",
+      "releaseInfo": "2020"
+    },
+    {
+      "id": "tt14452776",
+      "type": "series",
+      "name": "The Bear",
+      "releaseInfo": "2022"
+    },
+    {
+      "id": "tt14759574",
+      "type": "series",
+      "name": "Mrs. Davis",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tt1266020",
+      "type": "series",
+      "name": "Parks and Recreation",
+      "releaseInfo": "2009"
+    },
+    {
+      "id": "tt10574236",
+      "type": "series",
+      "name": "Station Eleven",
+      "releaseInfo": "2021"
+    },
+    {
+      "id": "tt21056886",
+      "type": "series",
+      "name": "Scavengers Reign",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tt1439629",
+      "type": "series",
+      "name": "Community",
+      "releaseInfo": "2009"
+    },
+    {
       "id": "tt5687612",
       "type": "series",
       "name": "Fleabag",
       "releaseInfo": "2016"
-    },
-    {
-      "id": "tt3526078",
-      "type": "series",
-      "name": "Schitt's Creek",
-      "releaseInfo": "2015"
     },
     {
       "id": "tt5580146",
