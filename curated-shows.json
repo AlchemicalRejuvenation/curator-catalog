@@ -1,16 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt14688458",
+      "type": "series",
+      "name": "Silo",
+      "releaseInfo": "2023"
+    },
+    {
+      "id": "tt28093628",
+      "type": "series",
+      "name": "Common Side Effects",
+      "releaseInfo": "2025"
+    },
+    {
       "id": "tt11280740",
       "type": "series",
       "name": "Severance",
       "releaseInfo": "2022"
-    },
-    {
-      "id": "tt10986410",
-      "type": "series",
-      "name": "Ted Lasso",
-      "releaseInfo": "2020"
     },
     {
       "id": "tt14452776",
